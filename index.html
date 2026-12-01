@@ -61,7 +61,7 @@
   <section id="tab-ask" class="tab">
     <div class="ask-head">
       <div><h2 class="sec">Ask</h2><p class="caveat">Answers come only from Chase Hughes’ work: <i>The Behavior Ops Manual</i> plus his own videos and site. Written in my own words, with page refs and links. Runs on your device, with no AI service.</p></div>
-      <div class="ask-tools"><button class="ghost" id="askGloss">Glossary</button><button class="ghost" id="askClear">Clear</button></div>
+      <div class="ask-tools"><button class="ghost" id="askPeople">Browse</button><button class="ghost" id="askGloss">Glossary</button><button class="ghost" id="askClear">Clear</button></div>
     </div>
     <div id="askLog" class="chat" aria-live="polite"></div>
     <form id="askBar" class="askbar" autocomplete="off">
@@ -77,8 +77,11 @@
     <p class="caveat">Real-life examples of behaviour profiling, played from YouTube. Each cue moment links to the matching Body cue and Ask entry. <b>Cues are indicators, not proof.</b> Analysts are reading stress and behaviour, not handing down a verdict. Courts and investigators decide facts.</p>
     <div class="wseg" id="watchSeg" role="tablist"><i></i><button data-g="hughes" role="tab">Chase Hughes</button><button data-g="others" role="tab">Other analysts</button></div>
     <p class="caveat wnote" id="watchNote"></p>
-    <div class="regions" id="watchConcepts"></div>
-    <div class="wfilter"><select id="watchCue" aria-label="Filter by cue"><option value="">Any cue</option></select><span id="watchCount" class="caveat"></span></div>
+    <p class="wlbl">What are you noticing about the person?</p>
+    <div class="regions" id="watchConcepts" aria-label="People-profiling category"></div>
+    <p class="caveat wphint" id="watchPHint" hidden></p>
+    <div class="wfilter"><select id="watchStream" class="wstream" aria-label="Mainstream or non-mainstream"><option value="both">Both streams</option><option value="main">Mainstream</option><option value="non">Non-mainstream</option></select><select id="watchCue" aria-label="Filter by cue"><option value="">Any cue</option></select><span id="watchCount" class="caveat"></span></div>
+    <p class="caveat wstream-note">Every analyst video here is <b>Non-mainstream</b>: practitioner reading, not a research study. One cue is never proof.</p>
     <div id="watchList"></div>
   </section>
 
